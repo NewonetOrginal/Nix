@@ -674,6 +674,7 @@ in
     rust-analyzer
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.opencode2
     inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.toktrack
+    inputs.codex-desktop.packages.${pkgs.system}.default
 
     # Desktop & Wayland Setup
     awww
