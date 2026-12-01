@@ -85,13 +85,13 @@ in
             criteria = "DP-1";
             mode = "2560x1440@200Hz";
             position = "0,0";
-            transform = "0";
+            transform = "normal";
           }
           {
             criteria = "DP-2";
             mode = "2560x1440@200Hz";
             position = "2560,0";
-            transform = "0";
+            transform = "normal";
           }
         ];
       }
